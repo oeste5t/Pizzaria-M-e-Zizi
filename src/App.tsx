@@ -112,7 +112,7 @@ export default function App() {
   const correctPhoneWithAreaCode = "5583993415033";
 
   return (
-    <div id="app-root-backdrop" className="min-h-screen bg-neutral-950 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(120,30,10,0.18),rgba(255,255,255,0))] text-zinc-100 flex items-center justify-center py-0 sm:py-8 font-sans antialiased selection:bg-amber-500 selection:text-zinc-950">
+    <div id="app-root-backdrop" className="min-h-screen bg-neutral-950 text-zinc-100 flex items-center justify-center py-0 sm:py-8 font-sans antialiased selection:bg-amber-500 selection:text-zinc-950">
       
       {/* Decorative Warm Flame Background Blur */}
       <div className="absolute top-1/4 left-1/3 w-96 h-96 bg-red-650/5 rounded-full filter blur-[120px] pointer-events-none" />
