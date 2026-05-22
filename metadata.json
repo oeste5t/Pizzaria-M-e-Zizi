@@ -1,0 +1,6 @@
+{
+  "name": "Pizzaria Mãe Zizi",
+  "description": "Aplicativo de delivery para a Pizzaria Mãe Zizi em João Pessoa - PB. Peça pizzas clássicas e outras delícias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
