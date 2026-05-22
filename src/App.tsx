@@ -115,8 +115,8 @@ export default function App() {
     <div id="app-root-backdrop" className="min-h-screen bg-neutral-950 text-zinc-100 flex items-center justify-center py-0 sm:py-8 font-sans antialiased selection:bg-amber-500 selection:text-zinc-950">
       
       {/* Decorative Warm Flame Background Blur */}
-      <div className="absolute top-1/4 left-1/3 w-96 h-96 bg-red-650/5 rounded-full filter blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-1/3 right-1/4 w-[500px] h-[500px] bg-amber-600/5 rounded-full filter blur-[150px] pointer-events-none" />
+      <div className="fixed top-1/4 left-1/3 w-96 h-96 bg-red-650/10 rounded-full filter blur-[120px] pointer-events-none" />
+      <div className="fixed bottom-1/3 right-1/4 w-[500px] h-[500px] bg-amber-600/10 rounded-full filter blur-[150px] pointer-events-none" />
 
       {/* Main Interactive Phone Layout frame on wide screens, responsive viewport on mobiles */}
       <div 
@@ -130,7 +130,7 @@ export default function App() {
         </div>
 
         {/* Viewport Contents */}
-        <div className="flex-1 overflow-y-auto pb-24 relative">
+        <div className="flex-1 overflow-y-auto pb-16 relative">
           
           {/* Tab 1: Início */}
           {activeTab === 'inicio' && (
@@ -318,7 +318,7 @@ export default function App() {
         {/* BOTTOM NAVIGATION TAB BAR */}
         <nav 
           id="tab-bar-navigation"
-          className="absolute bottom-0 inset-x-0 h-16 bg-zinc-950 border-t border-zinc-900 grid grid-cols-4 items-center justify-center text-center px-1 z-40"
+          className="fixed bottom-0 inset-x-0 h-16 bg-zinc-950 border-t border-zinc-900 grid grid-cols-4 items-center justify-center text-center px-1 z-40 sm:max-w-md sm:left-1/2 sm:-translate-x-1/2 sm:rounded-b-[2.5rem]"
         >
           {[
             { id: 'inicio', label: 'Início', icon: Home },
