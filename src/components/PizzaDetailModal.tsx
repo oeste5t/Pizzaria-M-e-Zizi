@@ -32,7 +32,6 @@ export default function PizzaDetailModal({ pizza, isOpen, onClose, onAddToCart }
   // Size details & modifiers
   const sizes: { id: PizzaSize; name: string; desc: string; priceDiff: number }[] = [
     { id: 'broto', name: 'Broto (4 fatias)', desc: 'Individual', priceDiff: -10.00 },
-    { id: 'media', name: 'Média (6 fatias)', desc: 'Ideal para 2', priceDiff: -5.00 },
     { id: 'grande', name: 'Grande (8 fatias)', desc: 'Tamanho Família', priceDiff: 0.00 }
   ];
 

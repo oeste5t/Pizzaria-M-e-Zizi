@@ -14,7 +14,7 @@ export interface Pizza {
   popular?: boolean;
 }
 
-export type PizzaSize = 'broto' | 'media' | 'grande';
+export type PizzaSize = 'broto' | 'grande';
 export type PizzaCrust = 'tradicional' | 'recheada_catupiry' | 'recheada_cheddar';
 
 export interface CartItem {
